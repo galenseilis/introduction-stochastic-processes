@@ -1,0 +1,14 @@
+[book]
+title = "An Introduction to Stochastic Processes"
+authors = ["Galen Seilis"]
+language = "en"
+src = "src"
+
+[build]
+create-missing = true
+
+[preprocessor.katex]
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "coal"

@@ -1,0 +1,17 @@
+[package]
+name = "stochastic-processes-code"
+version = "0.1.0"
+edition = "2021"
+description = "Runnable Rust examples for the book An Introduction to Stochastic Processes"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+rand = "0.9"
+rand_distr = "0.5"
+nalgebra = "0.34"
+num-complex = "0.4"
+
+[lib]
+name = "spbook"
+path = "src/lib.rs"

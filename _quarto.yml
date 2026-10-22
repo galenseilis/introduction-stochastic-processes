@@ -1,0 +1,96 @@
+project:
+  type: book
+
+book:
+  title: "An Introduction to Stochastic Processes"
+  author: "Galen Seilis"
+  date: today
+  description: "An Introduction to Stochastic Processes"
+  chapters:
+    - index.md
+    - src/introduction.md
+    - part: "Part I. Foundations"
+      chapters:
+        - src/foundations/measure-theoretic-probability.md
+        - src/foundations/random-variables.md
+        - src/foundations/conditional-expectation.md
+        - src/foundations/construction-of-processes.md
+    - part: "Part II. Martingale Theory"
+      chapters:
+        - src/martingales/filtrations-and-stopping-times.md
+        - src/martingales/definitions-and-examples.md
+        - src/martingales/doob-inequalities.md
+        - src/martingales/convergence-theorems.md
+        - src/martingales/optional-stopping.md
+        - src/martingales/decompositions.md
+    - part: "Part III. Probabilistic Potential Theory"
+      chapters:
+        - src/potential-theory/doob-potential-theory.md
+    - part: "Part IV. Markov Processes"
+      chapters:
+        - src/markov/discrete-time-chains.md
+        - src/markov/hitting-times.md
+        - src/markov/continuous-time-chains.md
+        - src/markov/semigroups-and-generators.md
+        - src/markov/diffusion-equations.md
+    - part: "Part V. Paths and Stochastic Analysis"
+      chapters:
+        - src/brownian/brownian-motion.md
+        - src/analysis/ito-calculus.md
+        - src/analysis/sdes.md
+        - src/analysis/random-differential-equations.md
+        - src/analysis/change-of-measure.md
+        - src/levy/levy-processes.md
+    - part: "Part VI. Stationary, Ergodic, and Spatial Processes"
+      chapters:
+        - src/stationary/spectral-theory.md
+        - src/stationary/ergodic-theorems.md
+        - src/fields/random-fields.md
+    - part: "Part VII. Renewal, Queueing, First Passage, and Computation"
+      chapters:
+        - src/renewal/renewal-theory.md
+        - src/queueing/queueing-theory.md
+        - src/first-passage/first-passage.md
+        - src/computation/monte-carlo.md
+        - src/computation/mcmc.md
+        - src/computation/rust-simulation.md
+    - part: "Part VIII. Causation and Causal Inference"
+      chapters:
+        - src/causality/causal-inference.md
+        - src/causality/stochastic-causality.md
+    - part: "Part IX. Indivisible Stochastic Processes"
+      chapters:
+        - src/indivisible/divisibility-and-markovianity.md
+        - src/indivisible/dynamical-systems.md
+        - src/indivisible/stochastic-processes.md
+        - src/indivisible/quantum-prerequisites.md
+        - src/indivisible/linear-algebra.md
+        - src/indivisible/dictionary.md
+        - src/indivisible/stochastic-quantum-theorem.md
+        - src/indivisible/implications.md
+    - part: "Appendices"
+      chapters:
+        - src/appendix/notation.md
+        - src/appendix/history.md
+        - src/appendix/references.md
+
+bibliography: indivisible-stochastic-processes-full/references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    math:
+      method: katex
+  pdf:
+    documentclass: scrreprt
+    toc: true
+    number-sections: true
+    math:
+      method: katex
