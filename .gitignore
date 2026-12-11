@@ -32,3 +32,15 @@ _book/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Generated from index.md by Quarto/Pandoc
+/index.tex
